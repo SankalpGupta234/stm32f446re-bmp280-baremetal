@@ -11,7 +11,7 @@
 | 3V3 | CSB |
 | GND | SDO |
 
-*(Wiring `SDO` to `GND` sets the BMP280 I2C address to `0x67`)*
+*(Wiring `SDO` to `GND` sets the BMP280 I2C address to `0x76`)*
 
 ## Usage
 
